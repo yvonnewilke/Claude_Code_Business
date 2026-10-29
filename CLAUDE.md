@@ -127,3 +127,4 @@ Um diesen Workspace an deine eigenen Bedürfnisse anzupassen, fülle deine Konte
 - Pläne in `plans/` mit datierten Dateinamen für die Historie
 - Outputs nach Typ/Zweck in `outputs/` organisiert
 - Referenzmaterialien in `reference/` zur Wiederverwendung
+- E-Mail-Setup (Google Workspace, Adressen, Gmail-Ordner und Filter): `context/email-setup.md`, Filter-Datei zum Import in `outputs/gmail/`

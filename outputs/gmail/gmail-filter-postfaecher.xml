@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!--
+  Gmail-Filter: Mails je nach Empfängeradresse in die Postfach-Ordner sortieren.
+  Import: Gmail im Browser → Zahnrad → Alle Einstellungen aufrufen →
+  „Filter und blockierte Adressen“ → „Filter importieren“.
+
+  fotocoach@      → Label „fotocoach“, bleibt im Posteingang
+  info@           → Label „info“, Posteingang überspringen
+  team.fotocoach@ → Label „team.fotocoach“, Posteingang überspringen
+  Outlook         → Label „Outlook“, Posteingang überspringen
+
+  Mails, die zusätzlich an fotocoach@ gehen, bleiben immer im Posteingang.
+-->
+<feed xmlns='http://www.w3.org/2005/Atom' xmlns:apps='http://schemas.google.com/apps/2006'>
+  <title>Mail Filters</title>
+  <id>tag:mail.google.com,2008:filters:postfaecher</id>
+  <updated>2026-10-29T12:00:00Z</updated>
+
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:postfaecher-fotocoach</id>
+    <updated>2026-10-29T12:00:00Z</updated>
+    <content></content>
+    <apps:property name='to' value='fotocoach@fotoatelier-yvonne.com'/>
+    <apps:property name='label' value='fotocoach'/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:postfaecher-info</id>
+    <updated>2026-10-29T12:00:00Z</updated>
+    <content></content>
+    <apps:property name='hasTheWord' value='{to:info@fotoatelier-yvonne.com deliveredto:info@fotoatelier-yvonne.com} -to:fotocoach@fotoatelier-yvonne.com'/>
+    <apps:property name='label' value='info'/>
+    <apps:property name='shouldArchive' value='true'/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:postfaecher-team</id>
+    <updated>2026-10-29T12:00:00Z</updated>
+    <content></content>
+    <apps:property name='hasTheWord' value='{to:team.fotocoach@fotoatelier-yvonne.com deliveredto:team.fotocoach@fotoatelier-yvonne.com} -to:fotocoach@fotoatelier-yvonne.com'/>
+    <apps:property name='label' value='team.fotocoach'/>
+    <apps:property name='shouldArchive' value='true'/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:postfaecher-outlook</id>
+    <updated>2026-10-29T12:00:00Z</updated>
+    <content></content>
+    <apps:property name='hasTheWord' value='to:fotoyvonne@outlook.com -to:fotocoach@fotoatelier-yvonne.com'/>
+    <apps:property name='label' value='Outlook'/>
+    <apps:property name='shouldArchive' value='true'/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+</feed>
